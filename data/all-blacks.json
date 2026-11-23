@@ -51,14 +51,15 @@
     },
     {
       "id": "ab-2026-nc-finals",
-      "title": "New Zealand – Nations Championship Finals Weekend (opponent & day TBC)",
-      "date": "2026-11-27",
+      "title": "England v New Zealand – Nations Championship 3rd-place final",
+      "start": "2026-11-28T16:40",
       "tz": "Europe/London",
+      "minutes": 120,
       "location": "Allianz Stadium, Twickenham",
-      "status": "placeholder",
-      "updated": "2026-10-16",
-      "end_date": "2026-11-29",
-      "notes": "The opponent, day and kick-off depend on the final pool standings after 21 November."
+      "status": "confirmed",
+      "updated": "2026-11-23",
+      "source": "https://www.planetrugby.com/news/springboks-v-france-rematch-nations-championship-finals-weekend-fixtures-confirmed",
+      "notes": "Finals weekend 3rd-place play-off; kick-off also confirmed by Sky Sports (4.40pm)."
     },
     {
       "id": "ab-2027-04-25-aus",

@@ -26,6 +26,29 @@
       "status": "confirmed",
       "updated": "2026-10-16",
       "source": "https://www.englandfootball.com/articles/2026/Feb/13/uefa-nations-league-2026-27-fixture-dates-confirmed-20261302"
+    },
+    {
+      "id": "eng-2027-03-27-nor",
+      "title": "Norway v England – Nations League quarter-final, 1st leg",
+      "start": "2027-03-27T17:00:00Z",
+      "tz": "Europe/Oslo",
+      "minutes": 120,
+      "location": "Ullevaal Stadion, Oslo",
+      "status": "confirmed",
+      "updated": "2026-11-23",
+      "source": "https://www.englandfootball.com/articles/2026/Nov/20/england-learn-uefa-nations-league-quarter-final-draw-20262011"
+    },
+    {
+      "id": "eng-2027-03-30-nor",
+      "title": "England v Norway – Nations League quarter-final, 2nd leg",
+      "start": "2027-03-30T19:45",
+      "tz": "Europe/London",
+      "minutes": 120,
+      "location": "Wembley Stadium, London",
+      "status": "confirmed",
+      "updated": "2026-11-23",
+      "source": "https://www.englandfootball.com/articles/2026/Nov/20/england-learn-uefa-nations-league-quarter-final-draw-20262011",
+      "notes": "The FA labels this 7.45pm GMT; after the clocks change it is 19:45 UK local time."
     }
   ]
 }
