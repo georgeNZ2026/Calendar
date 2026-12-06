@@ -1,0 +1,66 @@
+{
+  "sport": "Auckland FC",
+  "sources": [
+    "https://www.espn.com/soccer/team/fixtures/_/id/22344/auckland-fc",
+    "https://www.fotmob.com/teams/1642068/fixtures/auckland-fc",
+    "https://aleagues.com.au/matches/a-league-men/"
+  ],
+  "notes": "Added at George's request for his NZ trip (13 Dec 2026 - 15 Jan 2027). Kick-offs stored as UTC; ESPN (US Eastern) and FotMob (UTC) agree.",
+  "events": [
+    {
+      "id": "akl-2026-12-19-wellington-phoenix",
+      "title": "Wellington Phoenix v Auckland FC – A-League Men (NZ Derby)",
+      "start": "2026-12-19T04:00:00Z",
+      "tz": "Pacific/Auckland",
+      "minutes": 120,
+      "location": "Wellington",
+      "status": "confirmed",
+      "updated": "2026-12-06",
+      "source": "https://www.espn.com/soccer/team/fixtures/_/id/22344/auckland-fc"
+    },
+    {
+      "id": "akl-2026-12-27-melbourne-city",
+      "title": "Melbourne City v Auckland FC – A-League Men",
+      "start": "2026-12-27T07:00:00Z",
+      "tz": "Australia/Melbourne",
+      "minutes": 120,
+      "location": "Melbourne",
+      "status": "confirmed",
+      "updated": "2026-12-06",
+      "source": "https://www.espn.com/soccer/team/fixtures/_/id/22344/auckland-fc"
+    },
+    {
+      "id": "akl-2027-01-01-adelaide-united",
+      "title": "Auckland FC v Adelaide United – A-League Men",
+      "start": "2027-01-01T04:00:00Z",
+      "tz": "Pacific/Auckland",
+      "minutes": 120,
+      "location": "Go Media Stadium, Auckland",
+      "status": "confirmed",
+      "updated": "2026-12-06",
+      "source": "https://www.espn.com/soccer/team/fixtures/_/id/22344/auckland-fc"
+    },
+    {
+      "id": "akl-2027-01-09-newcastle-jets",
+      "title": "Newcastle Jets v Auckland FC – A-League Men",
+      "start": "2027-01-09T06:00:00Z",
+      "tz": "Australia/Sydney",
+      "minutes": 120,
+      "location": "Newcastle, NSW",
+      "status": "confirmed",
+      "updated": "2026-12-06",
+      "source": "https://www.espn.com/soccer/team/fixtures/_/id/22344/auckland-fc"
+    },
+    {
+      "id": "akl-2027-01-15-melbourne-victory",
+      "title": "Melbourne Victory v Auckland FC – A-League Men",
+      "start": "2027-01-15T08:40:00Z",
+      "tz": "Australia/Melbourne",
+      "minutes": 120,
+      "location": "Melbourne",
+      "status": "confirmed",
+      "updated": "2026-12-06",
+      "source": "https://www.espn.com/soccer/team/fixtures/_/id/22344/auckland-fc"
+    }
+  ]
+}

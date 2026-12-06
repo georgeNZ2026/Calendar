@@ -18,6 +18,10 @@
     {"id": "sailgp", "name": "SailGP", "emoji": "⛵", "enabled": true,
      "follow": "Every race weekend, one event per race day once times are published"},
     {"id": "americas-cup", "name": "America's Cup", "emoji": "⛵", "enabled": true,
-     "follow": "Every Louis Vuitton Cup stage and the Match"}
+     "follow": "Every Louis Vuitton Cup stage and the Match"},
+    {"id": "auckland-fc", "name": "Auckland FC", "emoji": "⚽", "enabled": true,
+     "follow": "A-League Men games during George's NZ trip (13 Dec 2026 - 15 Jan 2027)"},
+    {"id": "asb-classic", "name": "ASB Classic", "emoji": "🎾", "enabled": true,
+     "follow": "Women's and men's tournaments, Auckland, January 2027 (during the NZ trip)"}
   ]
 }

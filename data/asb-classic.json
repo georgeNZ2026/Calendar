@@ -1,0 +1,71 @@
+{
+  "sport": "ASB Classic",
+  "sources": [
+    "https://www.aucklandnz.com/events/all-events/asb-classic",
+    "https://www.coneystanleyevents.co.nz/tennis/asb_womens_classic",
+    "https://www.coneystanleyevents.co.nz/tennis/asb_mens_classic"
+  ],
+  "notes": "Added at George's request for his NZ trip (13 Dec 2026 - 15 Jan 2027). Session times are Centre Court start times and may change. The men's final (Sat 16 Jan, 11:30) is after the trip and deliberately not included.",
+  "events": [
+    {
+      "id": "asb-2027-women-main-draw",
+      "title": "ASB Classic – Women's main draw",
+      "date": "2027-01-04",
+      "end_date": "2027-01-08",
+      "tz": "Pacific/Auckland",
+      "location": "Manuka Doctor Arena, Auckland",
+      "status": "placeholder",
+      "updated": "2026-12-06",
+      "notes": "Day session from 11:00 (Fri 13:00), night session from 17:30.",
+      "source": "https://www.coneystanleyevents.co.nz/tennis/asb_womens_classic"
+    },
+    {
+      "id": "asb-2027-women-semis",
+      "title": "ASB Classic – Women's semi-finals",
+      "start": "2027-01-09T11:30",
+      "tz": "Pacific/Auckland",
+      "minutes": 360,
+      "location": "Manuka Doctor Arena, Auckland",
+      "status": "provisional",
+      "updated": "2026-12-06",
+      "notes": "Day session 11:30 and twilight session 15:30, one singles semi-final in each.",
+      "source": "https://www.coneystanleyevents.co.nz/tennis/asb_womens_classic"
+    },
+    {
+      "id": "asb-2027-women-final",
+      "title": "ASB Classic – Women's final",
+      "start": "2027-01-10T15:00",
+      "tz": "Pacific/Auckland",
+      "minutes": 180,
+      "location": "Manuka Doctor Arena, Auckland",
+      "status": "provisional",
+      "updated": "2026-12-06",
+      "notes": "Twilight session: singles and doubles finals.",
+      "source": "https://www.coneystanleyevents.co.nz/tennis/asb_womens_classic"
+    },
+    {
+      "id": "asb-2027-men-main-draw",
+      "title": "ASB Classic – Men's main draw",
+      "date": "2027-01-11",
+      "end_date": "2027-01-14",
+      "tz": "Pacific/Auckland",
+      "location": "Manuka Doctor Arena, Auckland",
+      "status": "placeholder",
+      "updated": "2026-12-06",
+      "notes": "Day session from 11:00, night session from 17:30.",
+      "source": "https://www.coneystanleyevents.co.nz/tennis/asb_mens_classic"
+    },
+    {
+      "id": "asb-2027-men-semis",
+      "title": "ASB Classic – Men's semi-finals",
+      "start": "2027-01-15T11:30",
+      "tz": "Pacific/Auckland",
+      "minutes": 360,
+      "location": "Manuka Doctor Arena, Auckland",
+      "status": "provisional",
+      "updated": "2026-12-06",
+      "notes": "Day session 11:30 and twilight session 15:30.",
+      "source": "https://www.coneystanleyevents.co.nz/tennis/asb_mens_classic"
+    }
+  ]
+}
