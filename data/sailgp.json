@@ -54,15 +54,28 @@
       "notes": "Racing start per the official ticket page; times are approximate and may change with weather or race conditions."
     },
     {
-      "id": "sailgp-2027-hong-kong",
-      "title": "SailGP – Hong Kong",
-      "date": "2027-01-23",
+      "id": "sailgp-2027-hong-kong-day1",
+      "title": "SailGP – Hong Kong, Day 1",
+      "start": "2027-01-23T13:30",
       "tz": "Asia/Hong_Kong",
+      "minutes": 120,
       "location": "Victoria Harbour, Hong Kong",
-      "status": "placeholder",
-      "updated": "2026-10-16",
-      "end_date": "2027-01-24",
-      "source": "https://www.sailingscuttlebutt.com/?p=134867"
+      "status": "provisional",
+      "notes": "Racing 13:30–15:00 per the official ticket page; times are approximate and may change with weather or race conditions.",
+      "updated": "2026-12-07",
+      "source": "https://tickets.sailgp.com/hong-kong/"
+    },
+    {
+      "id": "sailgp-2027-hong-kong-day2",
+      "title": "SailGP – Hong Kong, Day 2",
+      "start": "2027-01-24T13:30",
+      "tz": "Asia/Hong_Kong",
+      "minutes": 120,
+      "location": "Victoria Harbour, Hong Kong",
+      "status": "provisional",
+      "notes": "Racing 13:30–15:00 per the official ticket page; times are approximate and may change with weather or race conditions.",
+      "updated": "2026-12-07",
+      "source": "https://tickets.sailgp.com/hong-kong/"
     },
     {
       "id": "sailgp-2027-perth",

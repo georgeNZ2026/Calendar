@@ -73,6 +73,30 @@
       "source": "https://www.allblacks.com/news/all-blacks/anzac-day-bledisloe-cup-test-to-launch-new-trans-tasman-tradition"
     },
     {
+      "id": "ab-2027-07-10-rsa",
+      "title": "New Zealand v South Africa – Rugby Championship",
+      "start": "2027-07-10T19:10",
+      "tz": "Pacific/Auckland",
+      "minutes": 120,
+      "location": "Eden Park, Auckland",
+      "status": "provisional",
+      "notes": "Kick-off 7.10pm NZ time per NZ Rugby's schedule announcement (1News, NZ Sports Wire); Eden Park's own page still lists kick-off times as to be confirmed.",
+      "updated": "2026-12-07",
+      "source": "https://www.1news.co.nz/2026/12/07/all-blacks-lock-in-springboks-home-double-header-as-wellington-misses-out/"
+    },
+    {
+      "id": "ab-2027-07-17-rsa",
+      "title": "New Zealand v South Africa – Rugby Championship",
+      "start": "2027-07-17T19:10",
+      "tz": "Pacific/Auckland",
+      "minutes": 120,
+      "location": "One New Zealand Stadium, Christchurch",
+      "status": "provisional",
+      "notes": "Kick-off 7.10pm NZ time per NZ Rugby's schedule announcement (1News, NZ Sports Wire); Eden Park's own page still lists kick-off times as to be confirmed.",
+      "updated": "2026-12-07",
+      "source": "https://www.1news.co.nz/2026/12/07/all-blacks-lock-in-springboks-home-double-header-as-wellington-misses-out/"
+    },
+    {
       "id": "ab-2027-07-31-aus",
       "title": "Australia v New Zealand – Bledisloe Cup / Rugby Championship",
       "date": "2027-07-31",
@@ -82,6 +106,30 @@
       "updated": "2026-10-29",
       "notes": "Kick-off not officially announced yet (Austadiums reports 3:45pm local).",
       "source": "https://www.allblacks.com/news/all-blacks/mcg-to-host-2027-bledisloe-cup-test"
+    },
+    {
+      "id": "ab-2027-08-07-aus",
+      "title": "New Zealand v Australia – Bledisloe Cup / Rugby Championship",
+      "start": "2027-08-07T19:10",
+      "tz": "Pacific/Auckland",
+      "minutes": 120,
+      "location": "Eden Park, Auckland",
+      "status": "provisional",
+      "notes": "Kick-off 7.10pm NZ time per NZ Rugby's schedule announcement (1News, NZ Sports Wire); Eden Park's own page still lists kick-off times as to be confirmed.",
+      "updated": "2026-12-07",
+      "source": "https://www.1news.co.nz/2026/12/07/all-blacks-lock-in-springboks-home-double-header-as-wellington-misses-out/"
+    },
+    {
+      "id": "ab-2027-09-17-sco",
+      "title": "New Zealand v Scotland – Test",
+      "start": "2027-09-17T19:10",
+      "tz": "Pacific/Auckland",
+      "minutes": 120,
+      "location": "Forsyth Barr Stadium, Dunedin",
+      "status": "provisional",
+      "notes": "Kick-off 7.10pm NZ time per NZ Rugby's schedule announcement (1News, NZ Sports Wire); Eden Park's own page still lists kick-off times as to be confirmed.",
+      "updated": "2026-12-07",
+      "source": "https://www.1news.co.nz/2026/12/07/all-blacks-lock-in-springboks-home-double-header-as-wellington-misses-out/"
     },
     {
       "id": "ab-2027-rwc-chi",
