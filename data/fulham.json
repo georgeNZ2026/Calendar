@@ -7,17 +7,6 @@
   ],
   "events": [
     {
-      "id": "ful-2026-10-17-hull-city",
-      "title": "Fulham v Hull City – Premier League",
-      "start": "2026-10-17T15:00",
-      "tz": "Europe/London",
-      "minutes": 120,
-      "location": "Craven Cottage, London",
-      "status": "confirmed",
-      "updated": "2026-10-16",
-      "source": "https://www.fulhamsupporterstrust.com/activity/colour-coded-fixture-list-2026-27/"
-    },
-    {
       "id": "ful-2026-10-24-coventry-city",
       "title": "Coventry City v Fulham – Premier League",
       "start": "2026-10-24T15:00",
@@ -176,13 +165,14 @@
     {
       "id": "ful-2027-01-09-fa-cup-r3-brighton-and-hove-albion",
       "title": "Fulham v Brighton & Hove Albion – FA Cup R3",
-      "date": "2027-01-09",
       "tz": "Europe/London",
       "location": "Craven Cottage, London",
-      "status": "placeholder",
-      "notes": "Not among the FA's main third-round TV selections (announced 11 Dec 2026), so likely Sat 9 Jan 15:00 (as the Fulham Supporters' Trust lists it), but the FA has not yet published the full third-round schedule.",
-      "updated": "2026-12-14",
-      "source": "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112"
+      "status": "confirmed",
+      "notes": "Not on TV. Date and time confirmed 15 Dec 2026; the Fulham Supporters' Trust lists the same.",
+      "updated": "2026-12-17",
+      "source": "https://uk.sports.yahoo.com/news/time-date-confirmed-albions-fa-123609417.html",
+      "start": "2027-01-09T15:00",
+      "minutes": 120
     },
     {
       "id": "ful-2027-01-16-newcastle-united",

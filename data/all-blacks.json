@@ -6,17 +6,6 @@
   ],
   "events": [
     {
-      "id": "ab-2026-10-17-aus",
-      "title": "Australia v New Zealand – Bledisloe Cup",
-      "start": "2026-10-17T15:45",
-      "tz": "Australia/Sydney",
-      "minutes": 120,
-      "location": "Accor Stadium, Sydney",
-      "status": "confirmed",
-      "updated": "2026-10-16",
-      "source": "https://www.sydneyolympicpark.nsw.gov.au/things-to-see-and-do/2026-bledisloe-cup-wallabies-v-all-blacks"
-    },
-    {
       "id": "ab-2026-11-07-sco",
       "title": "Scotland v New Zealand – Nations Championship",
       "start": "2026-11-07T14:10",
@@ -99,13 +88,14 @@
     {
       "id": "ab-2027-07-31-aus",
       "title": "Australia v New Zealand – Bledisloe Cup / Rugby Championship",
-      "date": "2027-07-31",
       "tz": "Australia/Melbourne",
       "location": "Melbourne Cricket Ground",
-      "status": "placeholder",
-      "updated": "2026-10-29",
-      "notes": "Kick-off not officially announced yet (Austadiums reports 3:45pm local).",
-      "source": "https://www.allblacks.com/news/all-blacks/mcg-to-host-2027-bledisloe-cup-test"
+      "status": "provisional",
+      "updated": "2026-12-17",
+      "notes": "3:45pm local per the MCG's own event listing; not yet announced by Rugby Australia or NZ Rugby.",
+      "source": "https://www.mcg.org.au/events",
+      "start": "2027-07-31T15:45",
+      "minutes": 120
     },
     {
       "id": "ab-2027-08-07-aus",

@@ -4,7 +4,8 @@
     "https://www.icc-cricket.com/news/new-zealand-announce-schedule-for-action-packed-home-summer",
     "https://www.cricket.com.au/news/4473637/",
     "https://www.wisden.com/cricket-news/england-home-schedule-for-2027-announced-complete-list-of-tests-odis-and-t20is-for-the-summer",
-    "https://www.nzc.nz/"
+    "https://www.nzc.nz/",
+    "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/fixture-schedule-announced-for-icc-men-s-cricket-world-cup-2027"
   ],
   "events": [
     {
@@ -464,10 +465,10 @@
       "start": "2027-01-19T11:00",
       "tz": "Pacific/Auckland",
       "minutes": 480,
-      "location": "Sky Stadium, Wellington",
+      "location": "Cello Basin Reserve, Wellington",
       "status": "confirmed",
-      "updated": "2026-10-16",
-      "source": "https://www.icc-cricket.com/news/new-zealand-announce-schedule-for-action-packed-home-summer"
+      "updated": "2026-12-17",
+      "source": "https://www.nzc.nz/media/os0hximr/nzc-international-schedule-26-27.pdf"
     },
     {
       "id": "bc-2027-sl-odi-3",
@@ -710,6 +711,66 @@
       "status": "confirmed",
       "updated": "2026-10-16",
       "source": "https://www.wisden.com/cricket-news/england-home-schedule-for-2027-announced-complete-list-of-tests-odis-and-t20is-for-the-summer"
+    },
+    {
+      "id": "bc-2027-cwc-rsa",
+      "title": "South Africa v New Zealand – Cricket World Cup",
+      "tz": "Africa/Johannesburg",
+      "location": "Newlands, Cape Town",
+      "status": "provisional",
+      "updated": "2026-12-17",
+      "source": "https://sportnation.nz/article/blackcaps-face-south-africa-in-icc-world-cup-opener",
+      "start": "2027-10-09T12:30",
+      "minutes": 480,
+      "notes": "Date and opponent are from the ICC schedule, which gives no start times. Time is from SportNation only."
+    },
+    {
+      "id": "bc-2027-cwc-ban",
+      "title": "New Zealand v Bangladesh – Cricket World Cup",
+      "tz": "Africa/Johannesburg",
+      "location": "Buffalo Park, KuGompo City (East London)",
+      "status": "provisional",
+      "updated": "2026-12-17",
+      "source": "https://sportnation.nz/article/blackcaps-face-south-africa-in-icc-world-cup-opener",
+      "start": "2027-10-12T12:30",
+      "minutes": 480,
+      "notes": "Date and opponent are from the ICC schedule, which gives no start times. Time is from SportNation only."
+    },
+    {
+      "id": "bc-2027-cwc-qualifier-b",
+      "title": "New Zealand v Qualifier B – Cricket World Cup",
+      "tz": "Africa/Harare",
+      "location": "Harare Sports Club",
+      "status": "provisional",
+      "updated": "2026-12-17",
+      "source": "https://sportnation.nz/article/blackcaps-face-south-africa-in-icc-world-cup-opener",
+      "start": "2027-10-17T12:30",
+      "minutes": 480,
+      "notes": "Date and opponent are from the ICC schedule, which gives no start times. Time is from SportNation only."
+    },
+    {
+      "id": "bc-2027-cwc-sl",
+      "title": "New Zealand v Sri Lanka – Cricket World Cup",
+      "tz": "Africa/Johannesburg",
+      "location": "Wanderers Stadium, Johannesburg",
+      "status": "provisional",
+      "updated": "2026-12-17",
+      "source": "https://sportnation.nz/article/blackcaps-face-south-africa-in-icc-world-cup-opener",
+      "start": "2027-10-20T10:00",
+      "minutes": 480,
+      "notes": "Date and opponent are from the ICC schedule, which gives no start times. Time is from SportNation only."
+    },
+    {
+      "id": "bc-2027-cwc-eng",
+      "title": "England v New Zealand – Cricket World Cup",
+      "tz": "Africa/Johannesburg",
+      "location": "St George's Park, Gqeberha",
+      "status": "provisional",
+      "updated": "2026-12-17",
+      "source": "https://sportnation.nz/article/blackcaps-face-south-africa-in-icc-world-cup-opener",
+      "start": "2027-10-23T10:00",
+      "minutes": 480,
+      "notes": "Date and opponent are from the ICC schedule, which gives no start times. Time is from SportNation and Yahoo Sports."
     }
   ]
 }
